@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 For My Love 💕</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background Blobs -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+    
+    <!-- Envelope that opens to reveal card -->
+    <div class="envelope-wrapper" id="envelopeWrapper">
+        <div class="envelope" id="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body">
+                <p class="click-text">Tap to Open 💌</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Valentine's Card -->
+    <div class="card-container" id="cardContainer">
+        <div class="card">
+            <!-- Front of Card -->
+            <div class="card-front">
+                <div class="card-corner top-left"></div>
+                <div class="card-corner top-right"></div>
+                <div class="card-corner bottom-left"></div>
+                <div class="card-corner bottom-right"></div>
+                <div class="heart-pulse">❤️</div>
+                <h1 class="title">Advanced Happy Valentine's Day</h1>
+                <div class="decorative-line"><span></span><span>♡</span><span></span></div>
+                <p class="subtitle">To the Ali of My Life</p>
+                <div class="decorative-hearts">
+                    <span>💕</span>
+                    <span>💗</span>
+                    <span>💕</span>
+                </div>
+                <button class="open-btn" id="openCardBtn">Open Your Card 💝</button>
+            </div>
+
+            <!-- Inside of Card -->
+            <div class="card-inside" id="cardInside">
+                <div class="message-container">
+                    <h2 class="love-title">A journey from the first day I asked ligaw to our 312 days being together as lovey and lovey hihi</h2>
+                    
+                    <!-- Month-by-Month Slideshow -->
+                    <div class="month-slideshow" id="monthSlideshow">
+                        <p class="memories-subtitle">January 2025 — February 2026</p>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" id="progressBar"></div>
+                        </div>
+                        
+                        <!-- Month 1: January 2025 (3 photos) -->
+                        <div class="month-slide active" data-month="1">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame">
+                                    <img src="assets/January/Messenger_creation_4943A227-0D7D-4456-B105-4D07A0D0E591.jpeg" alt="January 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/January/Messenger_creation_597DB11F-2E43-4F4C-80FC-20501C51568C.jpeg" alt="January 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/January/Messenger_creation_B046E939-5E0C-4E32-A557-1A89AD12AE38.jpeg" alt="January 2025" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label">January 2025</p>
+                            <div class="month-counter">1 / 14</div>
+                        </div>
+
+                        <!-- Month 2: February 2025 (4 photos) -->
+                        <div class="month-slide" data-month="2">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame">
+                                    <img src="assets/February/Messenger_creation_A3CEC510-2884-4584-B802-408B11152145.jpeg" alt="February 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/February/Messenger_creation_A6DE3F1B-0481-4179-ABEE-24FAB0807338.jpeg" alt="February 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/February/Messenger_creation_ABA0B5EA-8FC6-4938-BAD6-339F4E3C8311.jpeg" alt="February 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/February/Messenger_creation_CC221D14-F410-4AD6-8A9D-D08F8A92909C.jpeg" alt="February 2025" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label">February 2025</p>
+                            <div class="month-counter">2 / 14</div>
+                        </div>
+
+                        <!-- Month 3: March 2025 (2 photos) -->
+                        <div class="month-slide" data-month="3">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame">
+                                    <img src="assets/March/Messenger_creation_A9C5C271-1F0A-43AC-A426-DC95CEC9CE20.jpeg" alt="March 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/March/Messenger_creation_F8CA39B7-56C9-4B6B-AB38-5530A7A68C65.jpeg" alt="March 2025" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label">March 2025</p>
+                            <div class="month-counter">3 / 14</div>
+                        </div>
+
+                        <!-- Month 4: April 2025 (3 photos) -->
+                        <div class="month-slide" data-month="4">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame">
+                                    <img src="assets/April/Messenger_creation_59DFE12E-964B-4EB6-A11A-5CA640DA2371.jpeg" alt="April 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/April/Messenger_creation_F5DBA034-8B1C-4CD8-98A3-ABDD4DC9FC00.jpeg" alt="April 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/April/Messenger_creation_FAB2628A-C114-40E5-9491-AE95020951D7.jpeg" alt="April 2025" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label">April 2025</p>
+                            <div class="month-counter">4 / 14</div>
+                        </div>
+
+                        <!-- Month 5: May 2025 (5 photos) -->
+                        <div class="month-slide" data-month="5">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame">
+                                    <img src="assets/May/Messenger_creation_3279EDF5-DD03-46B2-82B7-862FE4693999.jpeg" alt="May 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/May/Messenger_creation_51D3BA3A-D61C-4761-B79C-62A110745551.jpeg" alt="May 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/May/Messenger_creation_5AB66B1F-3AF4-4793-A578-97F7A5A6EADE.jpeg" alt="May 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/May/Messenger_creation_8712F27C-6F5A-41A7-82EF-9C0729F06DCF.jpeg" alt="May 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/May/Messenger_creation_E65CEE40-6AF1-4CC5-9EDE-EC0B7657F8AF.jpeg" alt="May 2025" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label">May 2025</p>
+                            <div class="month-counter">5 / 14</div>
+                        </div>
+
+                        <!-- Month 6: June 2025 (2 photos) -->
+                        <div class="month-slide" data-month="6">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame">
+                                    <img src="assets/June/Messenger_creation_05496156-D80C-4415-95A3-562DB4C2080C.jpeg" alt="June 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/June/Messenger_creation_AA6757F7-B106-4951-BEBE-ACA8E3BED5AE.jpeg" alt="June 2025" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label">June 2025</p>
+                            <div class="month-counter">6 / 14</div>
+                        </div>
+
+                        <!-- Month 7: July 2025 (3 photos) -->
+                        <div class="month-slide" data-month="7">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame">
+                                    <img src="assets/July/Messenger_creation_0A9680BB-3B54-4DF3-BD4A-9D6FC9A5AB48.jpeg" alt="July 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/July/Messenger_creation_7B43ADA1-E63C-45C6-BF07-3E6A252E9111.jpeg" alt="July 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/July/Messenger_creation_8F6BF58D-44CF-4EC3-90EF-41AF374FD0AF.jpeg" alt="July 2025" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label">July 2025</p>
+                            <div class="month-counter">7 / 14</div>
+                        </div>
+
+                        <!-- Month 8: August 2025 (3 photos) -->
+                        <div class="month-slide" data-month="8">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame">
+                                    <img src="assets/August/Messenger_creation_0ECA0A62-CB0C-4A4C-8D24-4C0BD000DF25 (1).jpeg" alt="August 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/August/Messenger_creation_0ECA0A62-CB0C-4A4C-8D24-4C0BD000DF25.jpeg" alt="August 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/August/Messenger_creation_E7F027D5-DCAB-4A89-BD8B-41DDB43B04A6.jpeg" alt="August 2025" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label">August 2025</p>
+                            <div class="month-counter">8 / 14</div>
+                        </div>
+
+                        <!-- Month 9: September 2025 (3 photos) -->
+                        <div class="month-slide" data-month="9">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame">
+                                    <img src="assets/September/Messenger_creation_488557D5-7049-458E-920F-027DDBB5FBBF.jpeg" alt="September 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/September/Messenger_creation_97168CAB-2DAB-4102-AA7D-74A08E6DE90D.jpeg" alt="September 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/September/Messenger_creation_FC8A83BE-CCF9-44AC-A318-52B8178D2FE1.jpeg" alt="September 2025" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label">September 2025</p>
+                            <div class="month-counter">9 / 14</div>
+                        </div>
+
+                        <!-- Month 10: October 2025 (5 photos) -->
+                        <div class="month-slide" data-month="10">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame">
+                                    <img src="assets/October/Messenger_creation_4662AE76-83DD-4053-B815-32B678A5309F.jpeg" alt="October 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/October/Messenger_creation_47B110A2-D03A-4FBF-8D2C-CAC2A9E9BA99.jpeg" alt="October 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/October/Messenger_creation_69652594-F0AC-4569-B297-4C0A4CB6A37B.jpeg" alt="October 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/October/Messenger_creation_891E9C3E-BD37-45B4-BC1E-61E4C3AAAA94.jpeg" alt="October 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/October/Messenger_creation_ACE8E9E8-1EC0-4F55-8BFB-BB28993F0B42.jpeg" alt="October 2025" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label">October 2025</p>
+                            <div class="month-counter">10 / 14</div>
+                        </div>
+
+                        <!-- Month 11: November 2025 (1 photo) -->
+                        <div class="month-slide" data-month="11">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame">
+                                    <img src="assets/November/Messenger_creation_E239B432-9DC1-4394-B9EB-A05F4932E06E.jpeg" alt="November 2025" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label">November 2025</p>
+                            <div class="month-counter">11 / 14</div>
+                        </div>
+
+                        <!-- Month 12: December 2025 (5 photos) -->
+                        <div class="month-slide" data-month="12">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame">
+                                    <img src="assets/December/Messenger_creation_061043E6-A731-413F-A5C6-990BDEED22E5.jpeg" alt="December 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/December/Messenger_creation_0ABBCE54-C188-4488-B7AE-4B14AB805E52.jpeg" alt="December 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/December/Messenger_creation_973BA6D3-E556-4409-9C54-DE06604099BA.jpeg" alt="December 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/December/Messenger_creation_C5DC2217-737F-49DF-838B-2DDD67CD96B3.jpeg" alt="December 2025" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame">
+                                    <img src="assets/December/Messenger_creation_D8690247-34B1-4948-A542-02F2138B4969.jpeg" alt="December 2025" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label">December 2025</p>
+                            <div class="month-counter">12 / 14</div>
+                        </div>
+
+                        <!-- Month 13: January 2026 (1 photo) -->
+                        <div class="month-slide" data-month="13">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame">
+                                    <img src="assets/January 2026/Messenger_creation_A2B1A5E9-C65C-4827-B447-78980240D0BC.jpeg" alt="January 2026" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label">January 2026</p>
+                            <div class="month-counter">13 / 14</div>
+                        </div>
+
+                        <!-- Month 14: February 2026 (3 photos) -->
+                        <div class="month-slide" data-month="14">
+                            <div class="month-photos-grid">
+                                <div class="month-photo-frame featured">
+                                    <img src="assets/February 2026/Messenger_creation_35642567-4AE8-4734-A638-67BA3E28E5DF.jpeg" alt="February 2026" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame featured">
+                                    <img src="assets/February 2026/Messenger_creation_5BE6A6B4-04E7-4349-9979-0CCED5CE47D3.jpeg" alt="February 2026" class="memory-photo">
+                                </div>
+                                <div class="month-photo-frame featured">
+                                    <img src="assets/February 2026/Messenger_creation_E9CC5A0E-6F9C-49E0-B973-A36FC4014D03.jpeg" alt="February 2026" class="memory-photo">
+                                </div>
+                            </div>
+                            <p class="month-label featured-label">February 2026 — Advanced Happy Valentine's Day!</p>
+                            <div class="month-counter">14 / 14</div>
+                        </div>
+
+                        <div class="slideshow-nav">
+                            <button class="slideshow-prev-btn" id="prevMonthBtn" style="display: none;">← Previous</button>
+                            <button class="slideshow-next-btn" id="nextMonthBtn">Next Month →</button>
+                        </div>
+                    </div>
+
+                    <!-- Love Letter (hidden until slideshow finishes) -->
+                    <div class="letter-section" id="letterSection" style="display: none;">
+
+                        <!-- Video Section -->
+                        <div class="video-section">
+                            <h3 class="video-title">My Favorite Video of You</h3>
+                            <div class="video-frame">
+                                <div class="video-placeholder" id="videoPlaceholder">
+                                    <!-- Replace the src below with your video file or YouTube embed -->
+                                    <!-- Option 1: Local video file -->
+                                    <video id="memoryVideo" controls playsinline poster="">
+                                        <source src="assets/Messenger_creation_642F2019-7755-442A-855A-AE143356A6B6.mp4" type="video/mp4">
+                                        Your browser does not support the video tag.
+                                    </video>
+                                    <!-- Option 2: YouTube embed (uncomment & replace VIDEO_ID) -->
+                                    <!-- <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
+                                    <div class="video-placeholder-content" id="videoPlaceholderContent">
+                                        <span class="video-placeholder-icon">🎥</span>
+                                        <span class="video-placeholder-text">Add Your Special Video</span>
+                                        <span class="video-placeholder-hint">A clip of us, a song, or a memory</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="section-divider"><span>♡</span></div>
+
+                        <div class="love-letter">
+                            <div class="letter-header">💌 My Dearest 💌</div>
+                            <div class="love-message" id="loveMessage">
+                                <p>Thank you for coming into my life ali, you are the best someone that had came into my life and made me so happy. I hope you know how i appreciate you even though i suck at expressing it sometimes.</p>
+                                
+                                <p>I hope you like this simple thing that i made for you kasi ang layo mo naman at nasa cavite pa ikaw. We'll be spending more time in the future don't ya worry.</p>
+                                
+                                <p>I just want you to know that i love you so much and this is my way of showing it to you. I love you my ali!</p>
+                            </div>
+                        </div>
+
+                        <button class="valentine-ask-btn" id="valentineAskBtn">Click me</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Will You Be My Valentine? Finale -->
+    <div class="valentine-overlay" id="valentineOverlay">
+        <div class="valentine-content">
+            <div class="fireworks"></div>
+            <h2>Will You Be My Valentine?</h2>
+            <div class="big-heart">💖</div>
+            <div class="valentine-buttons">
+                <button class="valentine-yes-btn" id="valentineYesBtn">💕 Yes! 💕</button>
+                <button class="valentine-no-btn" id="valentineNoBtn">No</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Celebration Screen (after saying Yes) -->
+    <div class="celebration-overlay" id="celebrationOverlay">
+        <div class="celebration-content">
+            <h2>🎉 I Love You Ali! 🎉</h2>
+            <div class="big-heart">💖</div>
+            <p>Advanced Happy Valentine's Day, My Ali 💕</p>
+            <div class="celebration-hearts" id="celebrationHearts"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
